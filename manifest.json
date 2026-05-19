@@ -1,0 +1,13 @@
+{
+    "name": "Галерея картин",
+    "description": "Галерея картин - творчество лучшее занятие",
+    "display": "standalone",
+    "background-color": "#fff",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "icons/logo.png",
+            "sizes": "192x192"
+        }
+    ]
+}
